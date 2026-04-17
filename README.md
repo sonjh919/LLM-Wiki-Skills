@@ -2,7 +2,7 @@
 
 [LLM Wiki 패턴](https://github.com/karpathy/LLM-Wiki)을 기반으로 한 개인 지식 베이스 운영 스킬 모음.
 
-AI가 위키를 읽고, 쓰고, 점검하는 세 가지 핵심 워크플로우를 Claude Code 스킬로 구현했습니다.
+AI가 위키를 읽고, 쓰고, 점검하고, 개선하는 핵심 워크플로우를 Claude Code 스킬로 구현했습니다.
 
 ## 설치
 
@@ -20,6 +20,7 @@ Claude Code에서 다음 명령어를 실행합니다:
 /plugin install ingest@LLM-Wiki-Skills
 /plugin install query@LLM-Wiki-Skills
 /plugin install lint@LLM-Wiki-Skills
+/plugin install improve@LLM-Wiki-Skills
 ```
 
 ### 수동 설치
@@ -41,6 +42,11 @@ curl -o .claude/skills/query/SKILL.md \
 mkdir -p .claude/skills/lint
 curl -o .claude/skills/lint/SKILL.md \
   https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/lint/SKILL.md
+
+# improve 스킬
+mkdir -p .claude/skills/improve
+curl -o .claude/skills/improve/SKILL.md \
+  https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/improve/SKILL.md
 ```
 
 ## 스킬 목록
@@ -50,6 +56,7 @@ curl -o .claude/skills/lint/SKILL.md \
 | **Ingest** | `/ingest` | raw/ 소스를 읽고 → 요약 → 대화 → wiki/ 페이지 생성 |
 | **Query** | `/query` | wiki/ 문서를 근거로 질문에 답변, 가치 있는 답변은 위키에 저장 |
 | **Lint** | `/lint` | 깨진 링크, 고아 페이지, 모순 등 위키 전체 점검 및 정리 |
+| **Improve** | `/improve` | 학습 패턴 분석 → 밸런스, 복습, 구조 보강, 결과물 개선 제안 |
 
 ## 전제 조건
 
