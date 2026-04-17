@@ -4,6 +4,45 @@
 
 AI가 위키를 읽고, 쓰고, 점검하는 세 가지 핵심 워크플로우를 Claude Code 스킬로 구현했습니다.
 
+## 설치
+
+### Plugin으로 설치 (권장)
+
+Claude Code에서 다음 명령어를 실행합니다:
+
+```
+/plugin marketplace add sonjh919/LLM-Wiki-Skills
+```
+
+원하는 스킬을 설치합니다:
+
+```
+/plugin install ingest@LLM-Wiki-Skills
+/plugin install query@LLM-Wiki-Skills
+/plugin install lint@LLM-Wiki-Skills
+```
+
+### 수동 설치
+
+프로젝트의 `.claude/skills/` 디렉토리에 직접 복사합니다:
+
+```bash
+# ingest 스킬
+mkdir -p .claude/skills/ingest
+curl -o .claude/skills/ingest/SKILL.md \
+  https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/ingest/SKILL.md
+
+# query 스킬
+mkdir -p .claude/skills/query
+curl -o .claude/skills/query/SKILL.md \
+  https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/query/SKILL.md
+
+# lint 스킬
+mkdir -p .claude/skills/lint
+curl -o .claude/skills/lint/SKILL.md \
+  https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/lint/SKILL.md
+```
+
 ## 스킬 목록
 
 | 스킬 | 명령어 | 설명 |
@@ -15,6 +54,7 @@ AI가 위키를 읽고, 쓰고, 점검하는 세 가지 핵심 워크플로우�
 ## 전제 조건
 
 - [Claude Code](https://claude.ai/code) 사용
+- Claude Code Plugin 기능 지원 버전
 - Obsidian 볼트 기반 LLM Wiki 구조:
 
 ```
@@ -30,19 +70,6 @@ LLM WIKI/
 └── output/         # 시각화, 학습 계획 등 결과물
 ```
 
-## 설치
+## 라이선스
 
-스킬 폴더를 `~/.claude/skills/`에 복사합니다:
-
-```bash
-cp -r ingest query lint ~/.claude/skills/
-```
-
-## 학습 프레임워크
-
-모든 개념 페이지는 아래 구조를 따릅니다:
-
-1. **왜 이 이름인가** — 이름의 유래
-2. **기존 문제** — 이 개념이 없었을 때의 문제
-3. **어떻게 해결하는가** — 문제 해결 방식
-4. **백엔드 개발에서의 활용** — 실제 개발에서의 활용 (선택)
+MIT
