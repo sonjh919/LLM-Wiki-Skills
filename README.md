@@ -21,6 +21,7 @@ Claude Code에서 다음 명령어를 실행합니다:
 /plugin install query@LLM-Wiki-Skills
 /plugin install lint@LLM-Wiki-Skills
 /plugin install improve@LLM-Wiki-Skills
+/plugin install review@LLM-Wiki-Skills
 ```
 
 ### 수동 설치
@@ -47,6 +48,11 @@ curl -o .claude/skills/lint/SKILL.md \
 mkdir -p .claude/skills/improve
 curl -o .claude/skills/improve/SKILL.md \
   https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/improve/SKILL.md
+
+# review 스킬
+mkdir -p .claude/skills/review
+curl -o .claude/skills/review/SKILL.md \
+  https://raw.githubusercontent.com/sonjh919/LLM-Wiki-Skills/main/skills/review/SKILL.md
 ```
 
 ## 스킬 목록
@@ -57,6 +63,7 @@ curl -o .claude/skills/improve/SKILL.md \
 | **Query** | `/query` | wiki/ 문서를 근거로 질문에 답변, 가치 있는 답변은 위키에 저장 |
 | **Lint** | `/lint` | 깨진 링크, 고아 페이지, 모순 등 위키 전체 점검 및 정리 |
 | **Improve** | `/improve` | 학습 패턴 분석 → 밸런스, 복습, 구조 보강, 결과물 개선 제안 |
+| **Review** | `/review` | GitHub PR 리뷰 → summary_PR_* 요약 → N=2~3 반복 원칙을 review_* 페이지로 승격 |
 
 ## 전제 조건
 
