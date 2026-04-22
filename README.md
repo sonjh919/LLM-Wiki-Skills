@@ -1,6 +1,6 @@
 # LLM Wiki Skills
 
-[LLM Wiki 패턴](https://github.com/karpathy/LLM-Wiki)을 기반으로 한 개인 지식 베이스 운영 스킬 모음.
+[LLM Wiki](https://github.com/sonjh919/LLM-WIKI)를 기반으로 한 개인 지식 베이스 운영 스킬 모음.
 
 AI가 위키를 읽고, 쓰고, 점검하고, 개선하는 핵심 워크플로우를 Claude Code 스킬로 구현했습니다.
 
