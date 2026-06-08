@@ -1,0 +1,44 @@
+skills/query/SKILL.md
+  s_4a29c3c3bc510b::t_be5227f53a2356 68-74
+  s_4a29c3c3bc510b::t_48baadd9c41933 48-49,52,55
+  s_4a29c3c3bc510b::t_ec57cc524845de 13-31
+  s_4a29c3c3bc510b::t_6d9a21c75e23df 43
+  s_4a29c3c3bc510b::t_2b804215b2b19d 118-120
+skills/ingest/SKILL.md
+  s_4a29c3c3bc510b::t_0e5d66095cf335 99,101,106,110-111,129-136,139
+  s_4a29c3c3bc510b::t_311cd36a7c75eb 76-78,80-86,91,94-95
+  s_4a29c3c3bc510b::t_fec3bd1375c076 13,15,18-33
+  s_4a29c3c3bc510b::t_e8cb39d2466d28 54-58
+  s_4a29c3c3bc510b::t_1f6a1f34e707ce 142,144,149-150,155,157,160-162
+skills/improve/SKILL.md
+  s_4a29c3c3bc510b::t_7f1293625b3aff 93-97
+  s_4a29c3c3bc510b::t_e7d1f269528ab0 109,115-117,119-120,122,124-129,131-134,136-138,140-142,144-145
+  s_4a29c3c3bc510b::t_6423ef89603f2f 83-86
+  s_4a29c3c3bc510b::t_5f4abb6961c50a 156,159,161
+  s_4a29c3c3bc510b::t_d277ad4dbf35b6 13-14,16-29
+  s_4a29c3c3bc510b::t_683fb850226d79 46-49,52
+skills/lint/SKILL.md
+  s_4a29c3c3bc510b::t_5c48e8023afb1b 101,109,113,116-119,121,123-126,128-130,132-134,136-138,140-143
+  s_4a29c3c3bc510b::t_4337bf7333d763 155,158-160
+  s_4a29c3c3bc510b::t_a8247be80684fc 56,58-60
+  s_4a29c3c3bc510b::t_be0da7c224798b 92,94,96,99
+  s_4a29c3c3bc510b::t_cea7a24984de09 13,15-16,20-28
+  s_4a29c3c3bc510b::t_bbdcd3ad7918ea 36,39-41,44-46
+  s_4a29c3c3bc510b::t_f529696e182498 70-72,74-75,77-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "c954ac6ed5b38bcb8e26efc87be52d6a2f5b3c66",
+  "prompts": {},
+  "sessions": {
+    "s_4a29c3c3bc510b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "19c028bb-a086-472d-903e-dafbed9f88f8",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "sonjh919 <kingjh1125@gmail.com>"
+    }
+  }
+}
