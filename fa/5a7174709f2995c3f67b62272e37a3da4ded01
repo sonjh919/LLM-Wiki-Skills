@@ -1,0 +1,19 @@
+README.md
+  s_4a29c3c3bc510b::t_c147d930e0ec64 62,68-69,74,78-88,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "fa5a7174709f2995c3f67b62272e37a3da4ded01",
+  "prompts": {},
+  "sessions": {
+    "s_4a29c3c3bc510b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "19c028bb-a086-472d-903e-dafbed9f88f8",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "sonjh919 <kingjh1125@gmail.com>"
+    }
+  }
+}
